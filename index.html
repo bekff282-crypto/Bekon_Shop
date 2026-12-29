@@ -1,0 +1,59 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="description" content="Bekon Shop — цифровые игровые товары и игровые предложения.">
+<title>Bekon Shop — игровой магазин</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css"><script src="products.js" defer></script><script src="script.js" defer></script>
+</head>
+<body>
+<div class="bg-glow glow-a"></div><div class="bg-glow glow-b"></div>
+<header class="header">
+ <a class="logo" href="#home"><img class="logo-image" src="assets/bekon-logo.png" alt="Логотип Bekon Shop"><span>BEKON<span>SHOP</span></span></a>
+ <nav class="nav" id="mainNav"><a href="#home">Главная</a><a href="#catalog">Каталог</a><a href="#benefits">Преимущества</a><a href="#how">Как купить</a><a href="#reviews">Отзывы</a><a href="#contacts">Контакты</a></nav>
+ <div class="header-actions"><button class="cart-open" id="openCart">Корзина <b id="cartCount">0</b></button><button class="menu-toggle" id="menuToggle" aria-label="Открыть меню">☰</button></div>
+</header>
+<main>
+<section class="hero section" id="home">
+ <div class="hero-text"><div class="eyebrow"><i></i> DIGITAL GAMING MARKET</div><h1>Прокачай свою<br><span>игру.</span></h1><p>Цифровые игровые предложения, подборки и подарочные товары. Выбирай позицию, добавляй в корзину и отправляй заявку в Telegram.</p>
+ <div class="hero-buttons"><a class="btn primary" href="#catalog">Перейти в каталог <b>↗</b></a><a class="btn ghost" href="#how">Как это работает</a></div>
+ <div class="hero-metrics"><div><b>01</b><small>Выбери товар</small></div><div><b>02</b><small>Добавь в корзину</small></div><div><b>03</b><small>Отправь заявку</small></div></div></div>
+ <div class="hero-visual"><div class="ring ring1"></div><div class="ring ring2"></div><div class="hero-tile tile-back"><small>BEKON / DIGITAL</small><strong>GAME<br>ON<span>.</span></strong><label>YOUR NEXT LEVEL</label></div><div class="hero-tile tile-front"><small>PLAYER CARD · 2026</small><div class="hero-symbol">✦</div><strong>LEVEL<br><em>UP</em></strong><label>PLAY WITHOUT LIMITS</label></div><div class="float-pill">✦ GAMING STORE</div></div>
+</section>
+
+<section class="section catalog" id="catalog">
+ <div class="section-title"><div><div class="eyebrow">SHOP / 01</div><h2>Каталог <span>товаров</span></h2></div><p>Выбирай категорию или найди нужную позицию через поиск.</p></div>
+ <div class="catalog-controls"><label class="search"><span>⌕</span><input id="searchInput" type="search" placeholder="Поиск по каталогу..." aria-label="Поиск товаров"></label><div class="filters" id="filters"><button class="filter active" data-category="all">Все</button><button class="filter" data-category="fps">FPS</button><button class="filter" data-category="sandbox">Sandbox</button><button class="filter" data-category="moba">MOBA</button><button class="filter" data-category="other">Цифровые товары</button></div></div>
+ <div class="product-grid" id="productGrid" aria-live="polite"></div><div class="empty" id="emptyState" hidden>Товары не найдены. Попробуй другой запрос.</div>
+</section>
+
+<section class="section benefits" id="benefits"><div class="section-title"><div><div class="eyebrow">WHY BEKON / 02</div><h2>Почему выбирают <span>нас?</span></h2></div></div>
+ <div class="benefit-grid"><article><div class="benefit-icon">⚡</div><h3>Быстрая заявка</h3><p>Отправляй выбранные позиции продавцу одним сообщением в Telegram.</p></article><article><div class="benefit-icon">◈</div><h3>Понятный каталог</h3><p>Категории, описания и цены собраны в одном удобном месте.</p></article><article><div class="benefit-icon">⌖</div><h3>Прямая связь</h3><p>Уточняй наличие, детали предложения и условия до оплаты.</p></article><article><div class="benefit-icon">▣</div><h3>Удобная корзина</h3><p>Добавляй несколько товаров и проверяй итоговую сумму заказа.</p></article></div>
+</section>
+
+<section class="section how" id="how"><div class="section-title"><div><div class="eyebrow">ORDER FLOW / 03</div><h2>Покупка в три <span>шага.</span></h2></div><p>Сайт оформляет заявку. Все детали сделки подтверждаются с продавцом.</p></div>
+ <div class="step-grid"><article><b>01</b><div>⌕</div><h3>Найди товар</h3><p>Изучи каталог, описание и стоимость.</p></article><article><b>02</b><div>▤</div><h3>Собери корзину</h3><p>Добавь позиции и проверь количество.</p></article><article><b>03</b><div>➤</div><h3>Напиши в Telegram</h3><p>Отправь заявку и уточни условия покупки.</p></article></div>
+</section>
+
+<section class="section reviews" id="reviews"><div class="section-title"><div><div class="eyebrow">COMMUNITY / 04</div><h2>Отзывы <span>покупателей.</span></h2></div><p>Примеры оформления блока. Замени их реальными отзывами после получения разрешения авторов.</p></div>
+ <div class="review-grid"><article><div class="stars">★★★★★</div><p>«Удобно, что можно собрать несколько позиций в одной заявке».</p><b>Покупатель 01</b><small>Пример отзыва</small></article><article><div class="stars">★★★★★</div><p>«Каталог понятный, описание и цена сразу видны».</p><b>Покупатель 02</b><small>Пример отзыва</small></article><article><div class="stars">★★★★★</div><p>«Быстро отправил список товаров через Telegram».</p><b>Покупатель 03</b><small>Пример отзыва</small></article></div>
+</section>
+
+<section class="section about" id="about"><div class="about-card"><div><div class="eyebrow">ABOUT US / 05</div><h2>Добро пожаловать<br>в <span>Bekon Shop.</span></h2></div><p>Bekon Shop — онлайн-витрина цифровых игровых предложений. Здесь можно посмотреть ассортимент, сравнить цены и отправить запрос на покупку. Мы стремимся сделать выбор понятным, а связь с магазином — простой.</p></div></section>
+
+<section class="section faq" id="faq"><div class="section-title"><div><div class="eyebrow">HELP CENTER / 06</div><h2>Частые <span>вопросы.</span></h2></div></div>
+ <details><summary>Как оформить заказ?</summary><p>Добавь товары в корзину и нажми «Отправить заказ в Telegram». Откроется чат с подготовленным сообщением.</p></details>
+ <details><summary>Как узнать, есть ли товар в наличии?</summary><p>Отправь заявку и уточни наличие у продавца. Демонстрационные позиции необходимо заменить актуальным ассортиментом.</p></details>
+ <details><summary>Можно ли оплатить прямо на сайте?</summary><p>Нет. Сейчас сайт только формирует заявку в Telegram. Способ оплаты согласовывается отдельно с продавцом.</p></details>
+ <details><summary>Как изменить каталог?</summary><p>Открой products.js и отредактируй массив products: название, категорию, цену, описание и изображение товара.</p></details>
+</section>
+
+<section class="section contact" id="contacts"><div class="contact-panel"><div><div class="eyebrow">CONTACT / 07</div><h2>Остались <span>вопросы?</span></h2><p>Напиши нам в Telegram — уточним детали предложения и ответим на вопросы.</p></div><a class="btn primary" id="contactTelegram" href="https://t.me/BekonShop" target="_blank" rel="noopener">Открыть Telegram ↗</a></div></section>
+<section class="section readme-section" id="readme"><div class="section-title"><div><div class="eyebrow">PROJECT GUIDE / 08</div><h2>Инструкция <span>магазина.</span></h2></div><p>Этот раздел загружает содержимое README.md из папки сайта.</p></div><pre id="readmeContent" class="readme-content">Загружаем README.md…</pre></section>\n<section class="section legal"><div class="legal-note"><b>Обрати внимание</b><p>Перед размещением и покупкой игровых аккаунтов проверь правила конкретной игры и платформы: передача или продажа аккаунтов может быть запрещена. Не передавай пароли от личной почты, платёжных сервисов или других важных аккаунтов. Используй только товары, которые разрешено законно передавать.</p></div></section>
+</main>
+<footer class="footer"><a class="logo" href="#home"><img class="logo-image" src="assets/bekon-logo.png" alt="Логотип Bekon Shop"><span>BEKON<span>SHOP</span></span></a><div class="footer-links"><a href="#catalog">Каталог</a><a href="#about">О магазине</a><a href="#faq">FAQ</a><a href="#contacts">Контакты</a></div><small>© 2026 Bekon Shop · Все права защищены</small></footer>
+
+<div class="overlay" id="overlay"></div><aside class="drawer" id="cartDrawer" aria-hidden="true"><div class="drawer-head"><div><div class="eyebrow">YOUR SELECTION</div><h2>Корзина</h2></div><button id="closeCart" class="close" aria-label="Закрыть">×</button></div><div id="cartItems" class="cart-items"></div><div class="drawer-foot"><div class="total"><span>Итого</span><b id="cartTotal">0 ₸</b></div><button class="btn primary checkout" id="checkoutButton">Отправить заказ в Telegram ↗</button><small>Оплата на сайте не производится. Условия подтверждаются в переписке.</small></div></aside><div class="toast" id="toast" role="status"></div>
+</body></html>
